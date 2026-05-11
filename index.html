@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>Cart</span>
+        </div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Shop</li>
+            <li>Collections</li>
+            <li>Trending</li>
+            <li>Contact</li>
+        </ul>
+
+        <div class="nav-icons">
+
+            <div class="search-box">
+                <i class="ri-search-line"></i>
+                <input type="text" placeholder="Search Products">
+            </div>
+
+            <div class="cart-icon">
+                <i class="ri-shopping-bag-3-line"></i>
+                <span id="cart-count">0</span>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+                NEXT LEVEL <br>
+                FASHION STORE
+            </h1>
+
+            <p>
+                Discover premium products with futuristic shopping experience.
+            </p>
+
+            <button>
+                Explore Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="categories">
+
+        <div class="category-card">🔥 Trending</div>
+        <div class="category-card">🎧 Electronics</div>
+        <div class="category-card">👟 Sneakers</div>
+        <div class="category-card">⌚ Watches</div>
+        <div class="category-card">🧥 Fashion</div>
+
+    </section>
+
+    <section class="products-section">
+
+        <div class="title-area">
+
+            <h2>Featured Products</h2>
+
+            <p>Best modern collections for your style</p>
+
+        </div>
+
+        <div class="products" id="products"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
